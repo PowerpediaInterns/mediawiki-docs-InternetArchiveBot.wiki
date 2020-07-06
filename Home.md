@@ -32,6 +32,7 @@ On the wiki, create an account for the bot, named "InternetArchiveBot" for examp
     * **Application description:** InternetArchiveBot owner
     * Enable "This consumer is for use only by InternetArchiveBot."
     * Enable the "By submitting this application..." acknowledgment.
+    ![OAuth owner-only consumer](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/OAuth%20owner-only%20consumer.png)
 4. Save the 4 tokens: consumer token, consumer secret, access token, and access secret.
 5. Go to the "IABot Management Interface". Right click on the login link, and copy it. It should contain the OAuth callback URL.
 6. Propose an OAuth editor consumer:
@@ -44,6 +45,7 @@ On the wiki, create an account for the bot, named "InternetArchiveBot" for examp
         * Edit protected pages
         * Create, edit, and move pages
     * Enable the "By submitting this application..." acknowledgment.
+    ![OAuth editor consumer](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/OAuth%20editor%20consumer.png)
 7. Save the 4 tokens: consumer token, consumer secret, access token, and access secret.
 8. From an account with the ["mwoauthmanageconsumer" OAuth right](https://www.mediawiki.org/wiki/Extension:OAuth#User_rights), go to the "Special:OAuthManageConsumers/proposed" page.
 9. Approve the two proposed OAuth consumers.
@@ -109,6 +111,8 @@ $interfaceMaster['members'][] = "InternetArchiveBot";
 1. Login to the "IABot Management Interface".
 2. It should redirect to the wiki, either to a wiki login page if not logged in yet or to a "Special:OAuth/authorize" page. Login to the InternetArchiveBot account on the wiki, and allow the OAuth application.
 3. Configure system globals:
+
+    ![InternetArchiveBot - Configure system globals](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Configure%20system%20globals.png)
 4. Define wiki:
     * **i18n source URL:** https://192.168.56.56/demo/api.php
     * **i18n source name:** meta
@@ -120,20 +124,31 @@ $interfaceMaster['members'][] = "InternetArchiveBot";
     * **Enable nobots compliance:** Yes
     * **OAuth key set to use:** default
     * **Wiki DB to use:** default
+
+    ![InternetArchiveBot - Define wiki](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20wiki.png)
 5. Define user groups:
     * root:
-    
+
+        ![InternetArchiveBot - Define user groups - root](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20user%20groups%20-%20root.png)
     * bot:
-    
+
+        ![InternetArchiveBot - Define user groups - bot](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20user%20groups%20-%20bot.png)
     * admin:
-    
+
+        ![InternetArchiveBot - Define user groups - admin](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20user%20groups%20-%20admin.png)
     * user:
-    
+
+        ![InternetArchiveBot - Define user groups - user](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20user%20groups%20-%20user.png)
     * basicuser:
-    
+
+        ![InternetArchiveBot - Define user groups - basicuser](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Define%20user%20groups%20-%20basicuser.png)
+
     See this comment for more explanations:
     https://github.com/cyberpower678/Cyberbot_II/issues/61#issuecomment-641425708
 6. Configure bot behavior:
+
+    ![InternetArchiveBot - Configure bot behavior](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/InternetArchiveBot%20-%20Configure%20bot%20behavior.png)
+
     See documentation on settings: https://meta.wikimedia.org/wiki/InternetArchiveBot#Configuration
 7. Define archive templates:
     * **Template name:** webarchive
