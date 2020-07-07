@@ -108,7 +108,7 @@ $wikiDBs = [
 ```
 4. Set the username:
 ```
-$interfaceMaster['members'][] = "InternetArchiveBot";
+$interfaceMaster['members'][] = 'InternetArchiveBot';
 ```
 
 ## InternetArchiveBot web interface setup
