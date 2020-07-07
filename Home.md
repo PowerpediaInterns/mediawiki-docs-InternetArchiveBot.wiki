@@ -1,9 +1,9 @@
 ## Software requirements
 
-* Web server
-* MySQL database
-* PHP 7+ with intl, mysqli, and curl modules
-* Composer
+* [Web server](https://httpd.apache.org/download.cgi)
+* [MySQL database](https://downloads.mariadb.org/)
+* [PHP 7+](https://www.php.net/downloads.php) with intl, mysqli, and curl modules
+* [Composer](https://getcomposer.org/download/)
 
 https://en.wikipedia.org/wiki/User_talk:Cyberpower678/Archive_68#InternetArchiveBot_setup_and_requirements
 
@@ -18,6 +18,9 @@ Install the extensions:
 
 Follow the installation instructions in the README:
 https://github.com/internetarchive/internetarchivebot/tree/master#readme
+
+See the install script for the Docker method:
+https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/blob/master/Scripts/install-docker.sh
 
 ## Wiki setup
 
@@ -153,4 +156,4 @@ $interfaceMaster['members'][] = "InternetArchiveBot";
 7. Define archive templates:
     * **Template name:** webarchive
     * **Template behavior:** Append template to URL
-    * **This is the name of the template being edited.:** {{webarchive|url=[|1=]{archiveurl}|date=[|2=]{archivetimestamp:automatic}|title={title}}}
+    * **This is the name of the template being edited.:** `{{webarchive|url=[|1=]{archiveurl}|date=[|2=]{archivetimestamp:automatic}|title={title}}}`
