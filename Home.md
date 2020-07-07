@@ -38,10 +38,12 @@ On the wiki, create an account for the bot, named "InternetArchiveBot" for examp
     ![OAuth owner-only consumer](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/OAuth%20owner-only%20consumer.png)
 4. Save the 4 tokens: consumer token, consumer secret, access token, and access secret.
 5. Go to the "IABot Management Interface". Right click on the login link, and copy it. It should contain the OAuth callback URL.
-6. Propose an OAuth editor consumer:
+6. Go to the "Special:OAuthConsumerRegistration/propose" page.
+7. Propose an OAuth editor consumer:
     * **Application name:** InternetArchiveBot editor
     * **Application description:** InternetArchiveBot editor
     * **OAuth "callback" URL:** http://192.168.56.56:8080/oauthcallback.php?action=login&wiki=demo&returnto=http://192.168.56.56:8080/
+    * Enable "Allow consumer to specify a callback in requests and use "callback" URL above as a required prefix.".
     * Enable applicable grants:
         * High-volume editing
         * Edit existing pages
@@ -49,9 +51,9 @@ On the wiki, create an account for the bot, named "InternetArchiveBot" for examp
         * Create, edit, and move pages
     * Enable the "By submitting this application..." acknowledgment.
     ![OAuth editor consumer](https://github.com/PowerpediaInterns/mediawiki-docs-InternetArchiveBot/raw/master/Images/Screenshots/OAuth%20editor%20consumer.png)
-7. Save the 4 tokens: consumer token, consumer secret, access token, and access secret.
-8. From an account with the ["mwoauthmanageconsumer" OAuth right](https://www.mediawiki.org/wiki/Extension:OAuth#User_rights), go to the "Special:OAuthManageConsumers/proposed" page.
-9. Approve the two proposed OAuth consumers.
+8. Save the 4 tokens: consumer token, consumer secret, access token, and access secret.
+9. From an account with the ["mwoauthmanageconsumer" OAuth right](https://www.mediawiki.org/wiki/Extension:OAuth#User_rights), go to the "Special:OAuthManageConsumers/proposed" page.
+10. Approve the two proposed OAuth consumers.
 
 ### Import templates
 
